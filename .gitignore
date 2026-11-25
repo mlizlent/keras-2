@@ -1,0 +1,29 @@
+# Virtual environments
+ex00/bin/
+ex00/etc/
+ex00/include/
+ex00/lib/
+ex00/lib64
+ex00/share/
+ex00/pyvenv.cfg
+venv/
+env/
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
